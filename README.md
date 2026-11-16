@@ -281,3 +281,7 @@ Como el broker también escucha en TCP (`1883`), puedes conectar un ESP32, Node�
 - Con el servidor propio, **los datos de los sensores no salen de tu red local**: viajan teléfono → servidor → consola.
 - El audio del micrófono y el vídeo de la cámara **se procesan en el propio teléfono**; solo se envían valores numéricos resumidos (nivel, tono, bandas, tono de color, movimiento), no audio ni imágenes.
 - Si usas el broker público de EMQX (respaldo para sitios estáticos), cualquiera que conozca el código de sala puede leer esos mensajes. El código es aleatorio y no se debería compartir públicamente.
+
+---
+
+Special thanks to Cami! U saved this project and my life... TuT
